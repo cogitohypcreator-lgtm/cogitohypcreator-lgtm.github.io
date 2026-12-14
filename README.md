@@ -1,0 +1,1 @@
+# cogitohypcreator-lgtm.github.io
